@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        nav {
+            background-color: black;
+        }
+        ul {
+            text-align: right;
+        }
+        li {
+            display: inline-block;
+            position: relative;
+            bottom: 40px;
+            padding-right: 60px;
+        }
+        a {
+            color: crimson ;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        img{
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            margin-top: 30px;
+            margin-left: 20px;
+        }
+       
+        main{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+        }    
+        .box1 {
+            width: 800px;
+            height: 800px;
+            background-color: black;
+            border: 1px solid black;
+            margin: 30px;
+        }
+        .box2{
+            width: 800px;
+            height: 800px;
+            background-color: gray;
+            border: 1px solid black;
+
+        }
+        .box1 {
+            display: inline-block;
+            position: relative;
+            left: 100px;
+        }
+        p {
+            color: white;
+            position: relative;
+            top: 300px;
+            padding: 30px;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+    <nav>
+        <img src="/image/Konjiki no Yami.jpeg" alt="">
+        <ul>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </ul>
+    </nav>
+    </header>
+    <main>
+    <div class="box1">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Magnam, accusantium! Tempora fuga quisquam cupiditate corrupti quod minima accusantium maiores facilis, ad beatae, odit perferendis incidunt, recusandae porro eligendi ducimus. Repudiandae, officiis? Saepe temporibus voluptatibus, laboriosam inventore beatae maxime sapiente voluptatum in neque, corrupti velit esse sint nemo illum, dicta vel.</p>
+    </div>
+    <div class="box1">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores velit officiis ducimus officia numquam inventore ipsam, earum enim aliquam sit consequuntur iusto explicabo molestiae possimus quidem libero facilis? Beatae enim molestiae, laboriosam ex suscipit eligendi accusamus culpa ratione pariatur corrupti odit recusandae odio accusantium itaque, eos officiis, libero quae sint!</p>
+    </div>
+    </main>
+</body>
+</html>
